@@ -29,6 +29,10 @@ These are single-intervention outcomes on nine development episodes in three see
 
 The [results report](docs/trajectory-results.md) retains all six readouts, fixed-action controls, per-seed differences, and the stopping decision.
 
+## Follow-up experiment
+
+A three-shard screen compared eight Meta-World tasks across 192 fresh resets. Under the predeclared rule, push, plate-slide, drawer-open, and door-open advanced to training and development collection. The report records all eight task outcomes and the matched comparisons planned for the new scorers. [Follow-up screening and collection](docs/foresight-screening.md)
+
 ## Reproduce the numbers
 
 Python 3.10 or later is enough. The recorded-study auditor uses only the standard library:
