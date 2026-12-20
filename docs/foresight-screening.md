@@ -25,6 +25,6 @@ Across all eight tasks, the reference succeeded in 231 of 384 paired comparisons
 
 The follow-up collects short physical prefixes and encodes steps 10, 25, and 50. Within each training or development split, a preassigned subset also gets two matched long continuations per candidate. This lets the scorer arms share the same training supervision, candidate banks, and measured downstream outcomes.
 
-The first verified learning shard contributed 64 training resets and 16 development resets. All 80 supplied short prefixes, and preassigned banks from 12 training and eight development resets supplied 320 long continuations. These are collection counts. The matched scorer comparison still needs its own results.
+Two verified learning shards contributed 128 training resets and 32 development resets. All 160 supplied short prefixes, and preassigned banks from 24 training and 16 development resets supplied 640 long continuations. The second shard recovered all 80 reset archives and its run summary from stopped storage. Its geometry check held zero groups. These are collection counts. The matched scorer comparison still needs its own results.
 
 The planned comparison pairs a direct scorer with an actual-future scorer and a forecast-trained scorer. A shared-weight input swap probes sensitivity to replacing measured futures with forecasts. Development selects comparators and estimates paired reset-level variance before confirmation sizing.
